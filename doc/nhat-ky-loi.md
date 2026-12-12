@@ -12,11 +12,13 @@
 
 | Ban | Smoke test (make bug N=..) | tb_mul16 (make bug N=.. TB_TOP=tb_mul16) |
 |-----|--------------------------------|------------------------------------------|
-| 1   |                                |                                          |
-| 2   |                                |                                          |
-| 3   |                                |                                          |
-| 4   |                                |                                          |
-| 5   |                                |                                          |
+| 1   | PASS |                                          |
+| 2   | PASS |                                          |
+| 3   | FAIL |                                          |
+| 4   | FAIL |                                          |
+| 5   | PASS |                                          |
+
+Smoke test khong thu resp_ready = 0 va khong gui yeu cau ke tiep khi bo nhan dang ban.
 
 ## Ban 1
 
